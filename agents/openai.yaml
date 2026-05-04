@@ -1,0 +1,4 @@
+interface:
+  display_name: "Low-Patience Product Review"
+  short_description: "用低耐心用户视角评审产品并输出Markdown报告"
+  default_prompt: "Use $low-patience-product-review to review this product flow and generate a standalone Markdown report."
